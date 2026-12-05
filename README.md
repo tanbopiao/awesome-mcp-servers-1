@@ -236,6 +236,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://searx.space/favicon.png" height="14" /> [Ihor-Sokoliuk/MCP-SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - A Model Context Protocol Server for [SearXNG](https://docs.searxng.org)
 - <img src="https://pragmar.com/media/static/images/mcp-server-webcrawl/favicon.png" height="14" /> [mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) - Advanced search and retrieval for web crawler data. Supports WARC, wget, Katana, SiteOne, and InterroBot crawlers.
 
+- <img src="https://avatars.githubusercontent.com/u/270839819?v=4" height="14"/> [Pialuo](https://github.com/tanbopiao/pialuo) - Lightweight web scraping MCP: fetch pages, prune to LLM-friendly markdown, extract structured data via CSS schema. Pure stdlib, zero dependencies
 <br />
 
 ## 🗺️ <a name="location-services"></a>Location Services
@@ -276,6 +277,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/todoist/E44332" height="14"/> [Todoist](https://github.com/abhiz123/todoist-mcp-server) - An MCP server implementation for Todoist, enabling natural language task management.
 - <img src="https://cdn.simpleicons.org/googlekeep/FFBB00" height="14"/> [Google Keep](https://github.com/feuerdev/keep-mcp) - Read, create, update and delete Google Keep notes.
 
+- <img src="https://avatars.githubusercontent.com/u/270839819?v=4" height="14"/> [Wengu](https://github.com/tanbopiao/wengu) - Cross-session persistent memory for AI agents: record observations, retrieve across sessions. Pure stdlib, single file, zero dependencies
 <br />
 
 ## ⚡ <a name="cloud-platforms"></a>Cloud Platforms
@@ -359,6 +361,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
+- <img src="https://avatars.githubusercontent.com/u/270839819?v=4" height="14"/> [Tanze](https://github.com/tanbopiao/tanze) - Lightweight deep-research MCP: plan, search, fetch, and synthesize cited research reports. Pure stdlib, zero dependencies
 <br />
 
 ## 🤝 <a name="ai-services"></a>AI Services
